@@ -17,3 +17,10 @@ flowchart LR
   S -- assigned tasks --> Volunteer
   S -- reports --> Manager
 ```
+## Who builds which part
+
+| Person | Part | What it covers |
+|---|---|---|
+| Marwan | Manager | Reports: number of members, events, volunteers |
+| Suhaib | Volunteer | Volunteer list, availability, assign to events |
+| Abdulrahman | Member | Member list, join request, event registration |
